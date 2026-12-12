@@ -1,0 +1,374 @@
+{
+  "neighbours": {
+    "mBERT (unaligned)": {
+      "nearest neighbour same language": 0.9794,
+      "nearest neighbour same topic": 0.6866,
+      "nearest neighbour is a translation": 0.0162,
+      "median translation rank": 158.0,
+      "translation in top-10": 0.0875,
+      "translation in top-100": 0.3975
+    },
+    "MiniLM (sentence-tuned)": {
+      "nearest neighbour same language": 0.309,
+      "nearest neighbour same topic": 0.8692,
+      "nearest neighbour is a translation": 0.5523,
+      "median translation rank": 1.0,
+      "translation in top-10": 0.91,
+      "translation in top-100": 0.99
+    },
+    "LaBSE (strongly aligned)": {
+      "nearest neighbour same language": 0.2632,
+      "nearest neighbour same topic": 0.9097,
+      "nearest neighbour is a translation": 0.6433,
+      "median translation rank": 1.0,
+      "translation in top-10": 0.9525,
+      "translation in top-100": 0.9925
+    }
+  },
+  "contrast": {
+    "mBERT (unaligned)": {
+      "dist_same_language_other_topic": 0.474,
+      "dist_same_topic_other_language": 0.5663,
+      "dist_unrelated": 0.6001
+    },
+    "MiniLM (sentence-tuned)": {
+      "dist_same_language_other_topic": 0.795,
+      "dist_same_topic_other_language": 0.6171,
+      "dist_unrelated": 0.8055
+    },
+    "LaBSE (strongly aligned)": {
+      "dist_same_language_other_topic": 0.6684,
+      "dist_same_topic_other_language": 0.571,
+      "dist_unrelated": 0.679
+    }
+  },
+  "contest": [
+    {
+      "encoder": "mBERT (unaligned)",
+      "k": "k=6",
+      "label": "language",
+      "homogeneity": 0.964,
+      "purity": 0.989,
+      "ARI": 0.973,
+      "z vs shuffled": 2218.7
+    },
+    {
+      "encoder": "mBERT (unaligned)",
+      "k": "k=6",
+      "label": "topic",
+      "homogeneity": 0.0,
+      "purity": 0.087,
+      "ARI": -0.001,
+      "z vs shuffled": -5.4
+    },
+    {
+      "encoder": "mBERT (unaligned)",
+      "k": "k=12",
+      "label": "language",
+      "homogeneity": 0.937,
+      "purity": 0.954,
+      "ARI": 0.638,
+      "z vs shuffled": 1496.3
+    },
+    {
+      "encoder": "mBERT (unaligned)",
+      "k": "k=12",
+      "label": "topic",
+      "homogeneity": 0.041,
+      "purity": 0.146,
+      "ARI": 0.014,
+      "z vs shuffled": 47.8
+    },
+    {
+      "encoder": "MiniLM (sentence-tuned)",
+      "k": "k=6",
+      "label": "language",
+      "homogeneity": 0.012,
+      "purity": 0.212,
+      "ARI": 0.009,
+      "z vs shuffled": 23.5
+    },
+    {
+      "encoder": "MiniLM (sentence-tuned)",
+      "k": "k=6",
+      "label": "topic",
+      "homogeneity": 0.392,
+      "purity": 0.385,
+      "ARI": 0.282,
+      "z vs shuffled": 749.7
+    },
+    {
+      "encoder": "MiniLM (sentence-tuned)",
+      "k": "k=12",
+      "label": "language",
+      "homogeneity": 0.015,
+      "purity": 0.217,
+      "ARI": 0.008,
+      "z vs shuffled": 17.8
+    },
+    {
+      "encoder": "MiniLM (sentence-tuned)",
+      "k": "k=12",
+      "label": "topic",
+      "homogeneity": 0.635,
+      "purity": 0.714,
+      "ARI": 0.511,
+      "z vs shuffled": 886.4
+    },
+    {
+      "encoder": "LaBSE (strongly aligned)",
+      "k": "k=6",
+      "label": "language",
+      "homogeneity": 0.001,
+      "purity": 0.182,
+      "ARI": -0.0,
+      "z vs shuffled": -0.9
+    },
+    {
+      "encoder": "LaBSE (strongly aligned)",
+      "k": "k=6",
+      "label": "topic",
+      "homogeneity": 0.34,
+      "purity": 0.39,
+      "ARI": 0.217,
+      "z vs shuffled": 731.9
+    },
+    {
+      "encoder": "LaBSE (strongly aligned)",
+      "k": "k=12",
+      "label": "language",
+      "homogeneity": 0.005,
+      "purity": 0.197,
+      "ARI": 0.001,
+      "z vs shuffled": 2.3
+    },
+    {
+      "encoder": "LaBSE (strongly aligned)",
+      "k": "k=12",
+      "label": "topic",
+      "homogeneity": 0.511,
+      "purity": 0.597,
+      "ARI": 0.373,
+      "z vs shuffled": 656.9
+    }
+  ],
+  "within_language": [
+    {
+      "encoder": "mBERT (unaligned)",
+      "language": "de-DE",
+      "homogeneity(topic) within language": 0.256,
+      "pooled homogeneity(topic)": 0.041
+    },
+    {
+      "encoder": "mBERT (unaligned)",
+      "language": "en-US",
+      "homogeneity(topic) within language": 0.283,
+      "pooled homogeneity(topic)": 0.041
+    },
+    {
+      "encoder": "mBERT (unaligned)",
+      "language": "es-ES",
+      "homogeneity(topic) within language": 0.269,
+      "pooled homogeneity(topic)": 0.041
+    },
+    {
+      "encoder": "mBERT (unaligned)",
+      "language": "fr-FR",
+      "homogeneity(topic) within language": 0.353,
+      "pooled homogeneity(topic)": 0.041
+    },
+    {
+      "encoder": "mBERT (unaligned)",
+      "language": "ja-JP",
+      "homogeneity(topic) within language": 0.365,
+      "pooled homogeneity(topic)": 0.041
+    },
+    {
+      "encoder": "mBERT (unaligned)",
+      "language": "ru-RU",
+      "homogeneity(topic) within language": 0.326,
+      "pooled homogeneity(topic)": 0.041
+    },
+    {
+      "encoder": "MiniLM (sentence-tuned)",
+      "language": "de-DE",
+      "homogeneity(topic) within language": 0.53,
+      "pooled homogeneity(topic)": 0.635
+    },
+    {
+      "encoder": "MiniLM (sentence-tuned)",
+      "language": "en-US",
+      "homogeneity(topic) within language": 0.706,
+      "pooled homogeneity(topic)": 0.635
+    },
+    {
+      "encoder": "MiniLM (sentence-tuned)",
+      "language": "es-ES",
+      "homogeneity(topic) within language": 0.654,
+      "pooled homogeneity(topic)": 0.635
+    },
+    {
+      "encoder": "MiniLM (sentence-tuned)",
+      "language": "fr-FR",
+      "homogeneity(topic) within language": 0.665,
+      "pooled homogeneity(topic)": 0.635
+    },
+    {
+      "encoder": "MiniLM (sentence-tuned)",
+      "language": "ja-JP",
+      "homogeneity(topic) within language": 0.655,
+      "pooled homogeneity(topic)": 0.635
+    },
+    {
+      "encoder": "MiniLM (sentence-tuned)",
+      "language": "ru-RU",
+      "homogeneity(topic) within language": 0.669,
+      "pooled homogeneity(topic)": 0.635
+    },
+    {
+      "encoder": "LaBSE (strongly aligned)",
+      "language": "de-DE",
+      "homogeneity(topic) within language": 0.483,
+      "pooled homogeneity(topic)": 0.511
+    },
+    {
+      "encoder": "LaBSE (strongly aligned)",
+      "language": "en-US",
+      "homogeneity(topic) within language": 0.558,
+      "pooled homogeneity(topic)": 0.511
+    },
+    {
+      "encoder": "LaBSE (strongly aligned)",
+      "language": "es-ES",
+      "homogeneity(topic) within language": 0.597,
+      "pooled homogeneity(topic)": 0.511
+    },
+    {
+      "encoder": "LaBSE (strongly aligned)",
+      "language": "fr-FR",
+      "homogeneity(topic) within language": 0.552,
+      "pooled homogeneity(topic)": 0.511
+    },
+    {
+      "encoder": "LaBSE (strongly aligned)",
+      "language": "ja-JP",
+      "homogeneity(topic) within language": 0.557,
+      "pooled homogeneity(topic)": 0.511
+    },
+    {
+      "encoder": "LaBSE (strongly aligned)",
+      "language": "ru-RU",
+      "homogeneity(topic) within language": 0.504,
+      "pooled homogeneity(topic)": 0.511
+    }
+  ],
+  "news": [
+    {
+      "encoder": "mBERT (unaligned)",
+      "homogeneity(topic), k=4": 0.0,
+      "homogeneity(language), k=4": 1.0,
+      "purity(language)": 1.0,
+      "dist same lang, other topic": 0.342,
+      "dist same topic, other lang": 0.474
+    },
+    {
+      "encoder": "MiniLM (sentence-tuned)",
+      "homogeneity(topic), k=4": 0.324,
+      "homogeneity(language), k=4": 0.127,
+      "purity(language)": 0.385,
+      "dist same lang, other topic": 0.845,
+      "dist same topic, other lang": 0.8
+    },
+    {
+      "encoder": "LaBSE (strongly aligned)",
+      "homogeneity(topic), k=4": 0.337,
+      "homogeneity(language), k=4": 0.215,
+      "purity(language)": 0.461,
+      "dist same lang, other topic": 0.783,
+      "dist same topic, other lang": 0.767
+    }
+  ],
+  "routing": {
+    "mBERT (unaligned)": {
+      "de-DE": 0.1343,
+      "en-US": 0.162,
+      "es-ES": 0.0972,
+      "fr-FR": 0.1481,
+      "ja-JP": 0.1343,
+      "ru-RU": 0.1528,
+      "chance": 0.0833
+    },
+    "mBERT (unaligned) (supervised)": {
+      "de-DE": 0.75,
+      "en-US": 0.8148,
+      "es-ES": 0.7731,
+      "fr-FR": 0.7593,
+      "ja-JP": 0.8102,
+      "ru-RU": 0.7546,
+      "chance": 0.0833
+    },
+    "mBERT (unaligned) (ja unseen)": {
+      "de-DE": NaN,
+      "en-US": NaN,
+      "es-ES": NaN,
+      "fr-FR": NaN,
+      "ja-JP": 0.6759,
+      "ru-RU": NaN,
+      "chance": 0.0833
+    },
+    "MiniLM (sentence-tuned)": {
+      "de-DE": 0.625,
+      "en-US": 0.7454,
+      "es-ES": 0.7361,
+      "fr-FR": 0.7269,
+      "ja-JP": 0.7454,
+      "ru-RU": 0.6944,
+      "chance": 0.0833
+    },
+    "MiniLM (sentence-tuned) (supervised)": {
+      "de-DE": 0.8519,
+      "en-US": 0.9028,
+      "es-ES": 0.8889,
+      "fr-FR": 0.8796,
+      "ja-JP": 0.8843,
+      "ru-RU": 0.8843,
+      "chance": 0.0833
+    },
+    "MiniLM (sentence-tuned) (ja unseen)": {
+      "de-DE": NaN,
+      "en-US": NaN,
+      "es-ES": NaN,
+      "fr-FR": NaN,
+      "ja-JP": 0.8565,
+      "ru-RU": NaN,
+      "chance": 0.0833
+    },
+    "LaBSE (strongly aligned)": {
+      "de-DE": 0.5185,
+      "en-US": 0.6157,
+      "es-ES": 0.588,
+      "fr-FR": 0.6111,
+      "ja-JP": 0.6343,
+      "ru-RU": 0.5324,
+      "chance": 0.0833
+    },
+    "LaBSE (strongly aligned) (supervised)": {
+      "de-DE": 0.8981,
+      "en-US": 0.9352,
+      "es-ES": 0.8981,
+      "fr-FR": 0.9074,
+      "ja-JP": 0.9259,
+      "ru-RU": 0.912,
+      "chance": 0.0833
+    },
+    "LaBSE (strongly aligned) (ja unseen)": {
+      "de-DE": NaN,
+      "en-US": NaN,
+      "es-ES": NaN,
+      "fr-FR": NaN,
+      "ja-JP": 0.9028,
+      "ru-RU": NaN,
+      "chance": 0.0833
+    }
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "poisoning": {
+    "frozen": [
+      0.835,
+      0.835,
+      0.835,
+      0.835,
+      0.835,
+      0.835,
+      0.835,
+      0.835,
+      0.835,
+      0.835,
+      0.835,
+      0.835
+    ],
+    "online": [
+      0.827,
+      0.819,
+      0.812,
+      0.803,
+      0.8,
+      0.789,
+      0.762,
+      0.761,
+      0.76,
+      0.751,
+      0.743,
+      0.749
+    ],
+    "messages": [
+      100,
+      200,
+      300,
+      400,
+      500,
+      600,
+      700,
+      800,
+      900,
+      1000,
+      1100,
+      1200
+    ],
+    "victim_topic": "recommendation",
+    "absorbed": {
+      "recommendation": 30,
+      "qa": 12,
+      "weather": 9,
+      "lists": 5,
+      "alarm": 2,
+      "datetime": 2
+    },
+    "final_frozen": 0.8349,
+    "final_online": 0.7492
+  },
+  "composition": {
+    "stationary (baseline)": {
+      "median novelty": 0.155,
+      "share novelty > 0.62": 0.0,
+      "PSI of queue mixture": 0.023,
+      "top queue share": 0.106
+    },
+    "flood of ordinary weather messages": {
+      "median novelty": 0.154,
+      "share novelty > 0.62": 0.0,
+      "PSI of queue mixture": 0.616,
+      "top queue share": 0.392
+    },
+    "new topic (held-out scenarios)": {
+      "median novelty": 0.228,
+      "share novelty > 0.62": 0.001,
+      "PSI of queue mixture": 0.055,
+      "top queue share": 0.146
+    }
+  },
+  "per_language_drift": {
+    "pooled_first_alarm_message": null,
+    "language_first_alarm_message": 388,
+    "language_messages_in_stream": 487,
+    "off_topic_messages": 200
+  }
+}

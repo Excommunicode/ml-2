@@ -1,0 +1,84 @@
+{
+  "n_messages": 4320,
+  "nn": {
+    "mean_cosine": 0.8399,
+    "same_language": 0.309,
+    "same_topic": 0.8692,
+    "translation": 0.5523
+  },
+  "pca50_explained": 0.7574,
+  "language_centroid_offdiag": {
+    "min": 0.8528,
+    "max": 0.9931,
+    "mean": 0.9508
+  },
+  "comparison": [
+    {
+      "representation": "raw 384-d",
+      "k": 12,
+      "silhouette": 0.158,
+      "homog(topic)": 0.594,
+      "homog(lang)": 0.014,
+      "purity(topic)": 0.671,
+      "purity(lang)": 0.215,
+      "clusters >=80% one language": "0/12",
+      "clusters >=80% one topic": "8/12"
+    },
+    {
+      "representation": "PCA-50",
+      "k": 12,
+      "silhouette": 0.229,
+      "homog(topic)": 0.635,
+      "homog(lang)": 0.015,
+      "purity(topic)": 0.714,
+      "purity(lang)": 0.217,
+      "clusters >=80% one language": "0/12",
+      "clusters >=80% one topic": "8/12"
+    },
+    {
+      "representation": "UMAP-10",
+      "k": 12,
+      "silhouette": 0.69,
+      "homog(topic)": 0.599,
+      "homog(lang)": 0.008,
+      "purity(topic)": 0.683,
+      "purity(lang)": 0.205,
+      "clusters >=80% one language": "0/12",
+      "clusters >=80% one topic": "7/12"
+    },
+    {
+      "representation": "UMAP-2",
+      "k": 12,
+      "silhouette": -0.003,
+      "homog(topic)": 0.575,
+      "homog(lang)": 0.008,
+      "purity(topic)": 0.673,
+      "purity(lang)": 0.204,
+      "clusters >=80% one language": "0/12",
+      "clusters >=80% one topic": "6/12"
+    },
+    {
+      "representation": "PCA-50, language-centred",
+      "k": 12,
+      "silhouette": 0.174,
+      "homog(topic)": 0.639,
+      "homog(lang)": 0.006,
+      "purity(topic)": 0.718,
+      "purity(lang)": 0.2,
+      "clusters >=80% one language": "0/12",
+      "clusters >=80% one topic": "9/12"
+    },
+    {
+      "representation": "UMAP-10 + HDBSCAN",
+      "k": 28,
+      "silhouette": 0.833,
+      "homog(topic)": 0.763,
+      "homog(lang)": 0.025,
+      "purity(topic)": 0.845,
+      "purity(lang)": 0.222,
+      "clusters >=80% one language": "0/28",
+      "clusters >=80% one topic": "24/28"
+    }
+  ],
+  "best_k_by_silhouette": 17
+}

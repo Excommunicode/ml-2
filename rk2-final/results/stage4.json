@@ -1,0 +1,195 @@
+{
+  "overall": {
+    "coverage (auto-routed)": 0.8796296296296297,
+    "accuracy on auto-routed": 0.9359649122807018,
+    "accuracy if every message routed": 0.8804012345679012,
+    "human review queue size": 156.0
+  },
+  "thresholds": {
+    "confidence": 0.5,
+    "novelty": 0.65
+  },
+  "per_language": {
+    "de-DE": {
+      "messages": 216,
+      "auto-routed": 0.81,
+      "accuracy (auto)": 0.949,
+      "accuracy (all)": 0.852,
+      "mean confidence": 0.754,
+      "mean novelty": 0.181
+    },
+    "en-US": {
+      "messages": 216,
+      "auto-routed": 0.903,
+      "accuracy (auto)": 0.938,
+      "accuracy (all)": 0.903,
+      "mean confidence": 0.854,
+      "mean novelty": 0.227
+    },
+    "es-ES": {
+      "messages": 216,
+      "auto-routed": 0.926,
+      "accuracy (auto)": 0.93,
+      "accuracy (all)": 0.889,
+      "mean confidence": 0.85,
+      "mean novelty": 0.179
+    },
+    "fr-FR": {
+      "messages": 216,
+      "auto-routed": 0.87,
+      "accuracy (auto)": 0.952,
+      "accuracy (all)": 0.884,
+      "mean confidence": 0.811,
+      "mean novelty": 0.177
+    },
+    "ja-JP": {
+      "messages": 216,
+      "auto-routed": 0.875,
+      "accuracy (auto)": 0.926,
+      "accuracy (all)": 0.88,
+      "mean confidence": 0.82,
+      "mean novelty": 0.185
+    },
+    "ru-RU": {
+      "messages": 216,
+      "auto-routed": 0.894,
+      "accuracy (auto)": 0.922,
+      "accuracy (all)": 0.875,
+      "mean confidence": 0.811,
+      "mean novelty": 0.183
+    }
+  },
+  "budget": [
+    {
+      "confidence threshold": 0.25,
+      "coverage on known topics": 0.9899691358024691,
+      "accuracy on auto-routed": 0.886983632112237,
+      "new topic sent to human": 0.10740740740740741,
+      "new topic silently misrouted": 0.8925925925925926
+    },
+    {
+      "confidence threshold": 0.3,
+      "coverage on known topics": 0.9753086419753086,
+      "accuracy on auto-routed": 0.8955696202531646,
+      "new topic sent to human": 0.21203703703703702,
+      "new topic silently misrouted": 0.787962962962963
+    },
+    {
+      "confidence threshold": 0.35,
+      "coverage on known topics": 0.9529320987654321,
+      "accuracy on auto-routed": 0.9036437246963562,
+      "new topic sent to human": 0.325,
+      "new topic silently misrouted": 0.675
+    },
+    {
+      "confidence threshold": 0.4,
+      "coverage on known topics": 0.9274691358024691,
+      "accuracy on auto-routed": 0.9151414309484193,
+      "new topic sent to human": 0.44166666666666665,
+      "new topic silently misrouted": 0.5583333333333333
+    },
+    {
+      "confidence threshold": 0.45,
+      "coverage on known topics": 0.9089506172839507,
+      "accuracy on auto-routed": 0.9227504244482173,
+      "new topic sent to human": 0.5425925925925926,
+      "new topic silently misrouted": 0.45740740740740743
+    },
+    {
+      "confidence threshold": 0.5,
+      "coverage on known topics": 0.8796296296296297,
+      "accuracy on auto-routed": 0.9359649122807018,
+      "new topic sent to human": 0.6175925925925926,
+      "new topic silently misrouted": 0.3824074074074074
+    },
+    {
+      "confidence threshold": 0.55,
+      "coverage on known topics": 0.8526234567901234,
+      "accuracy on auto-routed": 0.9466063348416289,
+      "new topic sent to human": 0.6805555555555556,
+      "new topic silently misrouted": 0.3194444444444444
+    },
+    {
+      "confidence threshold": 0.6,
+      "coverage on known topics": 0.8194444444444444,
+      "accuracy on auto-routed": 0.955743879472693,
+      "new topic sent to human": 0.7240740740740741,
+      "new topic silently misrouted": 0.2759259259259259
+    },
+    {
+      "confidence threshold": 0.65,
+      "coverage on known topics": 0.7932098765432098,
+      "accuracy on auto-routed": 0.9610894941634242,
+      "new topic sent to human": 0.7694444444444445,
+      "new topic silently misrouted": 0.23055555555555557
+    },
+    {
+      "confidence threshold": 0.7,
+      "coverage on known topics": 0.7492283950617284,
+      "accuracy on auto-routed": 0.9691040164778579,
+      "new topic sent to human": 0.8157407407407408,
+      "new topic silently misrouted": 0.18425925925925926
+    },
+    {
+      "confidence threshold": 0.75,
+      "coverage on known topics": 0.7091049382716049,
+      "accuracy on auto-routed": 0.9815016322089227,
+      "new topic sent to human": 0.8518518518518519,
+      "new topic silently misrouted": 0.14814814814814814
+    },
+    {
+      "confidence threshold": 0.8,
+      "coverage on known topics": 0.6682098765432098,
+      "accuracy on auto-routed": 0.9826789838337182,
+      "new topic sent to human": 0.8777777777777778,
+      "new topic silently misrouted": 0.12222222222222222
+    }
+  ],
+  "drift": {
+    "stationary": {
+      "windows": 10.0,
+      "alarms (MMD)": 0.0,
+      "alarms (PSI)": 0.0,
+      "mean MMD ratio": 0.326,
+      "max PSI": 0.225,
+      "accuracy (end to end)": 0.849,
+      "accuracy (auto-routed only)": 0.944,
+      "abstention": 0.101,
+      "mean confidence": 0.821
+    },
+    "slang": {
+      "windows": 10.0,
+      "alarms (MMD)": 0.0,
+      "alarms (PSI)": 3.0,
+      "mean MMD ratio": 0.435,
+      "max PSI": 0.486,
+      "accuracy (end to end)": 0.75,
+      "accuracy (auto-routed only)": 0.933,
+      "abstention": 0.196,
+      "mean confidence": 0.768
+    },
+    "new topic": {
+      "windows": 10.0,
+      "alarms (MMD)": 10.0,
+      "alarms (PSI)": 10.0,
+      "mean MMD ratio": 2.099,
+      "max PSI": 4.315,
+      "accuracy (end to end)": 0.0,
+      "accuracy (auto-routed only)": 0.0,
+      "abstention": 0.639,
+      "mean confidence": 0.472
+    }
+  },
+  "mitigation": {
+    "baseline router": {
+      "clean test accuracy": 0.88,
+      "slang stream accuracy": 0.835,
+      "slang stream sent to human": 0.196
+    },
+    "with slang augmentation": {
+      "clean test accuracy": 0.873,
+      "slang stream accuracy": 0.855,
+      "slang stream sent to human": 0.149
+    }
+  }
+}

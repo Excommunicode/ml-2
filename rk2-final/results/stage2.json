@@ -1,0 +1,40 @@
+{
+  "reconstruction": [
+    {
+      "model": "VAE, 32-d latent",
+      "mean cosine": 0.924,
+      "top-1 self-retrieval": 0.944
+    },
+    {
+      "model": "PCA, 32 components",
+      "mean cosine": 0.848,
+      "top-1 self-retrieval": 0.707
+    },
+    {
+      "model": "identity (ceiling)",
+      "mean cosine": 1.0,
+      "top-1 self-retrieval": 1.0
+    }
+  ],
+  "sampling": {
+    "generated -> nearest real, mean cosine": 0.678,
+    "real -> nearest real, mean cosine": 0.84,
+    "generated -> nearest real, 10th percentile": 0.582,
+    "share of generated within 0.95 of a real message": 0.0,
+    "distinct nearest real messages for 500 samples": 395.0
+  },
+  "conditional": {
+    "conditioned topic == topic of nearest real message": 0.878,
+    "same, for real messages (ceiling)": 0.833,
+    "conditioned language == language of nearest real message, modal share": 0.25,
+    "distinct nearest real messages for 360 samples": 202.0,
+    "mean pairwise cosine among generated": 0.465,
+    "max cosine to any real message (copy detector)": 0.938
+  },
+  "latent_clustering": {
+    "homogeneity(language)": 0.012,
+    "homogeneity(topic)": 0.549,
+    "purity(language)": 0.209,
+    "purity(topic)": 0.622
+  }
+}
